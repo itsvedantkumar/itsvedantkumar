@@ -1,15 +1,7 @@
-<div align="center">
+Hi, I'm Vedant
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsvedantkumar/itsvedantkumar/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsvedantkumar/itsvedantkumar/output/github-contribution-grid-snake.svg" />
-  <img alt="" src="https://raw.githubusercontent.com/itsvedantkumar/itsvedantkumar/output/github-contribution-grid-snake.svg" />
-</picture>
+I plan to own the world very soon
 
-<br /><br />
+Currently I'm taking baby steps to build myself up to be worthy of owning the world
 
-<a href="https://vedant.to"><img src="assets/globe.svg" width="22" alt="" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://x.com/itsvedantkumar"><img src="assets/x.svg" width="20" alt="" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:vedant@simulacrum.world"><img src="assets/mail.svg" width="22" alt="" /></a>
-
-</div>
+My personal website provides an in-depth to my world philosophy & psyche: vedant.to
